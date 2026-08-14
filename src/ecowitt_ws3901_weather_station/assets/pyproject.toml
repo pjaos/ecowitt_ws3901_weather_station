@@ -1,0 +1,35 @@
+[project]
+name = "ecowitt_ws3901_weather_station"
+version = "0.1.6"
+description = "Save data from an ECOWITT WS3901 display with a WS90 sensor connected to a sqllite or a mysql database.."
+authors = [
+    {name = "Paul Austen",email = "pjaos@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10.12,<4"
+dependencies = [
+]
+
+[tool.poetry.dependencies]
+pytest = "*"
+plotly = "*"
+nicegui = ">=3.15.0"
+p3lib = "^1.1.169"
+pillow = "*"
+psutil = "*"
+rich = "*"
+pymysql = "*"
+
+[tool.poetry.scripts]
+ws3901_db = "ecowitt_ws3901_weather_station.ws3901_db:main"
+
+[tool.poetry]
+packages = [{include = "ecowitt_ws3901_weather_station", from = "src"}]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
