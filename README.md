@@ -393,8 +393,6 @@ ecowitt_ws3901_weather_station/
 
 Paul Austen — <pjaos@gmail.com>
 
-*(Add a `LICENSE` file to declare how others may use this project.)*
-
 ## Acknowledgements
 
 Development of this project was assisted by [Claude](https://claude.ai) (Anthropic's AI assistant),
